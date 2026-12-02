@@ -63,6 +63,10 @@ You can use this link ([BITS F464 Lab and Tutorial link](https://bits-f464.githu
 
 *If you can't get a book, it is okay to just go over the GitHub repositories or any other materials that you can find associated with these books. The AIMA book is readily available everywhere (1st-3rd editions).*
 
+### Previous Sem Questions
+
+Please find attached the previous sem question paper [here](qs/finalQ_25-26s2.pdf).
+
 
 ### Students' Repository and Projects
 
