@@ -34,8 +34,9 @@ The course handout is [here](admin/ai_handout_2026-2027_s1.pdf). The course lect
 |        | Latent variable models (VAE) ([slides](https://github.com/tirtharajdash/CS-F425_Deep-Learning/blob/main/Lectures/Lecture25.pdf)) |
 | Week 11| Reward-based Intelligence: MDP, Q-learning (Lecture) ([slides](materials/mdp.pdf)) |
 |        | Reward-based Intelligence: Deep RL (Lecture) ([slides](https://github.com/tirtharajdash/CS-F407-AI-AY2025-26-S2/blob/main/lectures/deep_rl.pdf)) |
-| Week 12| Reward-based Intelligence: RLHF (Lecture) ([slides](https://github.com/tirtharajdash/CS-F407-AI-AY2025-26-S2/blob/main/lectures/rlhf.pdf))|
-|        | Reward-based Intelligence (Hands-on) |
+| Week 12| Reward-based Intelligence (Hands-on) |
+|        | Reward-based Intelligence: RLHF ([slides](materials/rlhf.pdf))
+| Week 13| AI course: Summary Quiz ([slides](materials/ai_summary_quiz.pdf))
 
 *In addition to these, there are weekly labs taken by the TAs and a tutorial taken by the instructors. DO NOT MISS THOSE!*
 
