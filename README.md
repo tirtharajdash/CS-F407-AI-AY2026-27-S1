@@ -67,7 +67,7 @@ You can use this link ([BITS F464 Lab and Tutorial link](https://bits-f464.githu
 
 Please find attached the previous sem (2025-26, S2) question paper [here](qs/finalQ_25-26s2.pdf). 
 
-Please see current semester final question papers: [comprehensive](qs/compre_sol.pdf), [paper reading](pap_read_sol.pdf), and the optional [quiz makeup](quiz_makeup_sol.pdf).
+Please see current semester final question papers: [comprehensive](qs/compre_sol.pdf), [paper reading](qs/pap_read_sol.pdf), and the optional [quiz makeup](qs/quiz_makeup_sol.pdf).
 
 
 ### Students' Repository and Projects
